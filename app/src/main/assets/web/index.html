@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#C85A6B" />
+  <title>Lovora Web — Couples App</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="toast" class="toast hidden"></div>
+
+  <div class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="./icon.svg" alt="Lovora" />
+        <div>
+          <div class="brand-name">Lovora</div>
+          <div class="brand-sub">Web · Direct Link</div>
+        </div>
+      </div>
+      <button class="nav-btn active" data-tab="home"><span class="nav-icon">⌂</span> Home Board</button>
+      <button class="nav-btn" data-tab="inbox"><span class="nav-icon">✉</span> Questions & Inbox</button>
+      <button class="nav-btn" data-tab="games"><span class="nav-icon">♟</span> Games Arcade</button>
+      <button class="nav-btn" data-tab="dates"><span class="nav-icon">✦</span> Plans & Dates</button>
+      <button class="nav-btn" data-tab="profile"><span class="nav-icon">⇄</span> Pair & Profile</button>
+    </aside>
+
+    <!-- Main View -->
+    <main class="main" id="app-root"></main>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav">
+    <button class="bnav-btn active" data-tab="home"><span>⌂</span><span>Home</span></button>
+    <button class="bnav-btn" data-tab="inbox"><span>✉</span><span>Inbox</span></button>
+    <button class="bnav-btn" data-tab="games"><span>♟</span><span>Games</span></button>
+    <button class="bnav-btn" data-tab="dates"><span>✦</span><span>Dates</span></button>
+    <button class="bnav-btn" data-tab="profile"><span>⇄</span><span>Pair</span></button>
+  </nav>
+
+  <!-- Modal Root -->
+  <div id="modal-root" class="hidden"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

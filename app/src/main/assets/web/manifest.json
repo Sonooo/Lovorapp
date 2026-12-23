@@ -1,0 +1,17 @@
+{
+  "name": "Lovora Web",
+  "short_name": "Lovora",
+  "description": "Lovora couples companion synced with the Lovora Android app.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF9F5",
+  "theme_color": "#C85A6B",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
